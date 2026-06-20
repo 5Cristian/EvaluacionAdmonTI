@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  examen-serie3:
+    image: cclaudio1/examen-admon-ti-serie3:v1
+    container_name: examen-serie3-portainer
+    ports:
+      - "8081:80"
+    restart: always
